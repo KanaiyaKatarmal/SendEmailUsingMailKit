@@ -1,0 +1,6 @@
+@SendEmailUsingMailKit_HostAddress = http://localhost:5230
+
+GET {{SendEmailUsingMailKit_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
